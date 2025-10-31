@@ -20,7 +20,7 @@ public class Codelab2 {
                     throw new InvalidAgeException("Usia tidak memenuhi! Tolong masukkan usia lebih besar dari 0 dan kurang dari 120");
                 }
                 ulang = true;
-                System.out.println("Usia kamu adalah: " + usia);
+                System.out.println("Usia kamu ialah: " + usia);
             } catch (InvalidAgeException e) {
                 System.out.println("Terjadi kesalahan: " + e.getMessage());
             } catch (Exception e) {
